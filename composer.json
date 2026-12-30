@@ -1,0 +1,22 @@
+{
+	"name": "biliplugins/bili-duplicate-media-cleaner",
+	"description": "Find and remove duplicate media files.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"autoload": {
+		"classmap": [
+			"src/"
+		]
+	},
+	"require": {
+		"php": ">=7.4",
+		"woocommerce/action-scheduler": "^4.2"
+	},
+	"config": {
+		"autoloader-suffix": "BiliMediaDedupler",
+		"preferred-install": "dist",
+		"platform": {
+			"php": "7.4"
+		}
+	}
+}
